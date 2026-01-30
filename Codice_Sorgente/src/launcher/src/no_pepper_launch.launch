@@ -1,0 +1,25 @@
+<launch>
+  <!-- Define arguments with their default values -->
+  <arg name="nao_ip" default="$(optenv NAO_IP 10.0.1.230)" />
+  <arg name="nao_port" default="$(optenv NAO_PORT 9559)" />
+  <arg name="GOOGLE_API_KEY" default="$(optenv GOOGLE_API_KEY 'GOOGLE-API-KEY')" />
+  <!-- Pass arguments as parameters   "aerial-tide-447515-a2"-->
+  <param name="nao_ip" type="string" value="$(arg nao_ip)" />
+  <param name="nao_port" type="string" value="$(arg nao_port)" />
+  <param name="GOOGLE_API_KEY" type="string" value="$(arg GOOGLE_API_KEY)" />
+  <param name="credentials_path" value="$(find dialog)/file/FILE.JSON" />
+  <param name="json_file_path" value="$(find dialog)/file/output.json" />
+  <param name="group_file_path" value="$(find dialog)/file/ranking.json" />
+  <param name="face_proto" value="$(find emotion)/models/opencv_face_detector.pbtxt" />
+  <param name="face_model" value="$(find emotion)/models/opencv_face_detector_uint8.pb" />
+  <param name="emotion_model" value="$(find emotion)/models/emotion.hdf5" />
+  <param name="vertex_project_id" type="string" value="PROJECT-NAME" />
+  <!-- Define nodes -->
+  <node pkg="emotion" type="webcam_acquisition_node.py" name="webcamNode" output="screen" />
+  <node pkg="emotion" type="EmotionRecognition.py" name="EmotionRecognition" output="screen" />
+  <node pkg="voice_detection" type="VoiceDetection.py" name="VoiceDetection" output="screen" />
+  <node pkg="voice_detection" type="GoogleAPINode.py" name="asr" args="--key=$(arg GOOGLE_API_KEY)" output="screen" />
+  <node pkg="dialog" type="DialogueService.py" name="GeminiServiceWrapper"  output="screen"/>
+  <node pkg="dialog" type="dialogue_io.py" name="dialogeInterfaceNonde" output="screen"/>
+
+</launch>

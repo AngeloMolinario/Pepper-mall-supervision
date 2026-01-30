@@ -1,0 +1,134 @@
+{
+    "Group ID": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6,
+        "6": 7,
+        "7": 8,
+        "8": 9,
+        "9": 10,
+        "10": 12,
+        "11": 13,
+        "12": 14,
+        "13": 15
+    },
+    "AFS": {
+        "0": 0.895,
+        "1": 0.594,
+        "2": 0.787,
+        "3": 0.513,
+        "4": 0.8,
+        "5": 0.882,
+        "6": 0.725,
+        "7": 0.862,
+        "8": 0.667,
+        "9": 0.751,
+        "10": 0.729,
+        "11": 0.562,
+        "12": 0.662,
+        "13": 0.488
+    },
+    "ranking_position": {
+        "0": 1,
+        "1": 11,
+        "2": 5,
+        "3": 13,
+        "4": 4,
+        "5": 2,
+        "6": 8,
+        "7": 3,
+        "8": 9,
+        "9": 6,
+        "10": 7,
+        "11": 12,
+        "12": 10,
+        "13": 14
+    },
+    "group_members": {
+        "0": [
+            "Sessa Antonio",
+            "Molinario Angelo",
+            "Martano Pietro",
+            "Ranauro Massimiliano"
+        ],
+        "1": [
+            "Gruppo1_member1",
+            "Gruppo1_member2",
+            "Gruppo1_member3",
+            "Gruppo1_member4"
+        ],
+        "2": [
+            "Gruppo2_member1",
+            "Gruppo2_member2",
+            "Gruppo2_member3",
+            "Gruppo2_member4"
+        ],
+        "3": [
+            "Gruppo3_member1",
+            "Gruppo3_member2",
+            "Gruppo3_member3",
+            "Gruppo3_member4"
+        ],
+        "4": [
+            "Gruppo4_member1",
+            "Gruppo4_member2",
+            "Gruppo4_member3",
+            "Gruppo4_member4"
+        ],
+        "5": [
+            "Gruppo5_member1",
+            "Gruppo5_member2",
+            "Gruppo5_member3",
+            "Gruppo5_member4"
+        ],
+        "6": [
+            "Gruppo6_member1",
+            "Gruppo6_member2",
+            "Gruppo6_member3",
+            "Gruppo6_member4"
+        ],
+        "7": [
+            "Gruppo7_member1",
+            "Gruppo7_member2",
+            "Gruppo7_member3",
+            "Gruppo7_member4"
+        ],
+        "8": [
+            "Gruppo8_member1",
+            "Gruppo8_member2",
+            "Gruppo8_member3",
+            "Gruppo8_member4"
+        ],
+        "9": [
+            "Gruppo9_member1",
+            "Gruppo9_member2",
+            "Gruppo9_member3",
+            "Gruppo9_member4"
+        ],
+        "10": [
+            "Gruppo10_member1",
+            "Gruppo10_member2",
+            "Gruppo10_member3",
+            "Gruppo10_member4"
+        ],
+        "11": [
+            "Gruppo11_member1",
+            "Gruppo11_member2",
+            "Gruppo11_member3"
+        ],
+        "12": [
+            "Gruppo12_member1",
+            "Gruppo12_member2",
+            "Gruppo12_member3"
+        ],
+        "13": [
+            "Gruppo13_member1",
+            "Gruppo13_member2",
+            "Gruppo13_member3",
+            "Gruppo13_member4"
+        ]
+    }
+}
